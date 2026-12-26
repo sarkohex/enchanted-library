@@ -1,0 +1,132 @@
+.footer {
+background: #12100D;
+padding: 70px 8% 25px;
+border-top: 1px solid #6B1020;
+}
+.footer-container {
+display: flex;
+justify-content: space-between;
+gap: 50px;
+padding-bottom: 50px;
+}
+.footer-brand h2 {
+color: #F2E8D5;
+font-family: Georgia, serif;
+font-size: 25px;
+margin-bottom: 15px;
+}
+.footer-brand h2 span {
+color: #C9A45C;
+}
+.footer-brand p {
+color: #B5A895;
+font-size: 13px;
+}
+.footer-decoration {
+color: #C9A45C;
+letter-spacing: 8px;
+margin-top: 25px;
+}
+.footer-links {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.footer-links h3 {
+color: #C9A45C;
+font-family: Georgia, serif;
+font-size: 19px;
+margin-bottom: 5px;
+}
+.footer-links a {
+color: #B5A895;
+font-size: 13px;
+text-decoration: none;
+transition: 0.3s;
+}
+.footer-links a:hover {
+color: #C9A45C;
+transform: translateX(5px);
+}
+.footer-message {
+max-width: 260px;
+text-align: center;
+align-self: center;
+}
+.footer-message span {
+color: #C9A45C;
+font-size: 11px;
+letter-spacing: 3px;
+}
+.footer-message p {
+color: #F2E8D5;
+font-family: Georgia, serif;
+font-size: 20px;
+line-height: 1.7;
+margin-top: 20px;
+}
+.footer-bottom {
+border-top: 1px solid #493522;
+padding-top: 25px;
+display: flex;
+justify-content: space-between;
+gap: 20px;
+}
+.footer-bottom p {
+color: #827563;
+font-size: 12px;
+}
+.footer-bottom span {
+color: #8B1A2E;
+}
+@media (max-width: 768px) {
+.footer {
+padding: 60px 5% 25px;
+}
+.footer-container {
+flex-wrap: wrap;
+gap: 40px;
+}
+.footer-brand {
+width: 45%;
+}
+.footer-links {
+width: 45%;
+}
+.footer-message {
+width: 100%;
+max-width: 100%;
+}
+.footer-bottom {
+flex-direction: column;
+align-items: center;
+text-align: center;
+}
+}
+@media (max-width: 480px) {
+.footer {
+padding: 50px 5% 25px;
+}
+.footer-container {
+flex-direction: column;
+align-items: center;
+text-align: center;
+gap: 40px;
+}
+.footer-brand {
+width: 100%;
+}
+.footer-links {
+width: 100%;
+align-items: center;
+}
+.footer-message {
+width: 100%;
+}
+.footer-bottom {
+gap: 15px;
+}
+.footer-bottom p {
+font-size: 11px;
+}
+}

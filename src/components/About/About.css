@@ -1,0 +1,141 @@
+.about {
+background: #211812;
+padding: 110px 8%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 70px;
+position: relative;
+overflow: hidden;
+}
+.about-content {
+width: 55%;
+position: relative;
+z-index: 2;
+}
+.about-label {
+color: #C9A45C;
+font-size: 13px;
+letter-spacing: 4px;
+margin-bottom: 25px;
+}
+.about-content h2 {
+color: #F2E8D5;
+font-family: Georgia, serif;
+font-size: 43px;
+line-height: 1.4;
+margin-bottom: 25px;
+}
+.about-content h2 span {
+color: #C9A45C;
+display: block;
+}
+.about-description {
+color: #B5A895;
+font-size: 15px;
+line-height: 2;
+margin-bottom: 20px;
+}
+.about-btn {
+display: inline-block;
+margin-top: 15px;
+padding: 14px 25px;
+background: #6B1020;
+border: 1px solid #C9A45C;
+color: #F2E8D5;
+text-decoration: none;
+transition: 0.3s;
+}
+.about-btn:hover {
+background: #8B1A2E;
+transform: translateY(-5px);
+}
+.about-quote {
+width: 40%;
+position: relative;
+z-index: 2;
+}
+.quote-border {
+min-height: 300px;
+padding: 40px 30px;
+border: 1px solid #C9A45C;
+outline: 1px solid rgba(201, 164, 92, 0.3);
+outline-offset: 10px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+background: linear-gradient(145deg, #302016, #17120F);
+}
+.quote-symbol {
+color: #C9A45C;
+font-family: Georgia, serif;
+font-size: 75px;
+height: 65px;
+}
+.quote-border p {
+color: #F2E8D5;
+font-family: Georgia, serif;
+font-size: 25px;
+line-height: 1.6;
+margin: 15px 0;
+}
+.quote-author {
+color: #B5A895;
+font-size: 13px;
+font-style: italic;
+}
+.quote-decoration {
+color: #C9A45C;
+letter-spacing: 8px;
+margin-top: 30px;
+}
+.about-decoration {
+position: absolute;
+right: 5%;
+top: 10%;
+color: rgba(201, 164, 92, 0.08);
+font-size: 250px;
+}
+@media (max-width: 768px) {
+.about {
+flex-direction: column;
+padding: 80px 6%;
+gap: 60px;
+}
+.about-content {
+width: 100%;
+}
+.about-content h2 {
+font-size: 38px;
+}
+.about-quote {
+width: 80%;
+}
+}
+@media (max-width: 480px) {
+.about {
+padding: 65px 5%;
+gap: 50px;
+}
+.about-content h2 {
+font-size: 32px;
+}
+.about-description {
+font-size: 14px;
+}
+.about-quote {
+width: 90%;
+}
+.quote-border {
+min-height: 260px;
+padding: 30px 20px;
+}
+.quote-border p {
+font-size: 21px;
+}
+.about-decoration {
+font-size: 150px;
+}
+}
